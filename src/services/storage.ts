@@ -17,7 +17,7 @@ import {
 const STORAGE_KEY = 'pendex.catalog.v1';
 
 const DEFAULT_STATE: PersistedUserState = {
-  libraryIds: ['uni-jetstream-standard', 'lamy-safari', 'muji-cap-gel'],
+  libraryIds: [],
   notesByPenId: {},
   customPens: [],
   penOverridesById: {},
