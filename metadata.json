@@ -1,0 +1,6 @@
+{
+  "name": "PenDex",
+  "description": "A modern, minimalist stationery catalog for exploring pens, rating writing performance, and keeping personal notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
